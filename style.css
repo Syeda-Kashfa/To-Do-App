@@ -2,6 +2,7 @@
     font-family: roboto;
     src: url(fonts/Roboto-VariableFont_wdth\,wght.ttf);
 }
+
 * {
     margin: 0;
     padding: 0;
@@ -27,8 +28,9 @@
     margin: 100px auto 20px;
     padding: 40px 30px 70px;
     border-radius: 10px;
-    box-shadow: 0px 0px 20px rgb(24, 126, 58), 0 0 40px rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 0px 20px rgba(33, 55, 155, 0.672), 0 0 40px rgba(0, 0, 0, 0.1);
 }
+
 
 .row {
     display: flex;
@@ -36,7 +38,7 @@
     justify-content: space-between;
     border-radius: 30px;
     flex-wrap: wrap;
-   
+
 
 }
 
@@ -44,7 +46,10 @@
     text-align: center;
     color: #fff;
     padding-bottom: 10px;
-    
+    color: #FFFFFF;
+background: #333333;
+text-shadow: 0 -1px 4px #FFF, 0 -2px 10px rgb(0, 21, 255), 0 -10px 20px #00bfff, 0 -18px 40px #F00;
+
 
 }
 
@@ -57,6 +62,10 @@ input {
     margin-left: 20px;
     flex: 1;
     margin-bottom: 20px;
+    color: #fff;
+    font-size: 16px;
+    padding-left: 10px;
+
 
 
 }
@@ -65,7 +74,7 @@ input {
     width: 80px;
     height: 40px;
     border-radius: 30px;
-    background: #3B82F6;
+    background: rgb(33, 55, 155);
     color: #fff;
     border: none;
     font-size: 16px;
@@ -78,7 +87,7 @@ input {
 
 #add:hover {
     background: #3A3A3A;
-    box-shadow: 0px 0px 15px rgb(24, 126, 58), 0 0 40px rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 0px 15px rgb(242, 243, 242), 0 0 40px rgba(16, 16, 178, 0.371);
 
 }
 
@@ -98,10 +107,11 @@ input:focus {
     color: #fff;
     font-size: 17px;
     padding-left: 10px;
+    font-weight: bold;
     border: none;
     outline: none;
     background: #3A3A3A;
-    box-shadow: 0px 0px 15px rgb(24, 126, 58), 0 0 40px rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 0px 15px rgb(242, 243, 242), 0 0 40px rgba(16, 16, 178, 0.371);
 }
 
 .main {
@@ -129,7 +139,6 @@ input:focus {
     gap: 3px;
     margin-right: 10px;
 
-
 }
 
 .btn button {
@@ -141,6 +150,7 @@ input:focus {
     font-size: 16px;
     outline: none;
     cursor: pointer;
+    box-shadow: 0px 0px 15px rgba(242, 243, 242, 0.653), 0 0 40px rgba(16, 16, 178, 0.371);
 
 
 
@@ -149,50 +159,68 @@ input:focus {
 
 .btn button:focus {
     background: #3A3A3A;
-    box-shadow: 0px 0px 15px rgb(24, 126, 58), 0 0 40px rgba(0, 0, 0, 0.1);
-
-}
-
-.dlt {
-    display: none;
+  box-shadow: 0px 0px 15px rgb(242, 243, 242), 0 0 40px rgba(16, 16, 178, 0.371);
 }
 
 
-@media screen and (max-width: 350px) {
+
+@media screen and (max-width: 400px) {
 
 
-input {
-    width: 180px;
-    height: 40px;
-    border-radius: 30px;
-    background: #121212;
-    border: none;
-    margin-left: 0px;
-    margin-bottom: 10px;
+    input {
+        width: 180px;
+        height: 40px;
+        border-radius: 30px;
+        background: #121212;
+        border: none;
+        margin-left: 0px;
+        margin-bottom: 10px;
 
+
+    }
+
+    .main {
+        display: flex;
+        background: #121212;
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        flex-wrap: wrap;
+        color: #fff;
+        align-items: start;
+        border-radius: 5px;
+        margin-left: 5px;
+        margin-bottom: 20px;
+        
+
+    }
+
+
+    #add {
+        width: 60px;
+        height: 40px;
+        border-radius: 20px;
+        background: #3B82F6;
+        color: #fff;
+        border: none;
+        font-size: 15px;
+        cursor: pointer;
+        margin-left: 5px;
+        margin-bottom: 20px;
+        font-weight: bold;
+
+    }
+
+    #add i {
+        font-size: 14px;
+
+
+    }
+
+    .btn {
+        margin-top: 10px;
+    }
 
 }
 
 
-#add {
-    width: 60px;
-    height: 40px;
-    border-radius: 20px;
-    background: #3B82F6;
-    color: #fff;
-    border: none;
-    font-size: 15px;
-    cursor: pointer;
-    margin-left: 5px;
-    margin-bottom: 10px;
-    font-weight: bold;
-
-}
-#add i {
-    font-size: 14px;
-
-
-}
-
-}
-    
