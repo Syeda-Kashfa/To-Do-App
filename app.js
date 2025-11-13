@@ -29,18 +29,38 @@ addBtn.addEventListener("click", () => {
       </div>
     `;
     list.appendChild(div);
+    Swal.fire({
+      title: "Item added!",
+      text: `"${value}" This value added in list 😊`,
+      icon: "success",
+      confirmButtonColor: "#10B981",
+      draggable: true
+    });
   } else {
-    // agar editElement set hai, to uski text update karo
+    //  editElement set hai, to uski text update kardi
     editElement.querySelector("li").innerText = value;
     editElement = null;
     //addBtn.innerText = "Add"; 
     addBtn.innerHTML = `<i class="fa-solid fa-plus" style="color: #ffffff;"></i>Add`
 
+    Swal.fire({
+      title: " Edited Successfully",
+      text: `"${value}" Edited your task ✅`,
+      icon: "success",
+      confirmButtonColor: "#10B981",
+    });
   }
 
+
   input.value = "";
+
 });
 
+input.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") {
+    addBtn.click();
+  }
+});
 
 function editTask(element) {
   editElement = element.closest(".main");
@@ -49,7 +69,27 @@ function editTask(element) {
 }
 
 function deleteTask(element) {
-  element.closest(".main").remove()
+  // element.closest(".main").remove()
+
+  Swal.fire({
+    title: "Are you sure?",
+    text: "You won't be able to revert this!",
+    icon: "warning",
+    showCancelButton: true,
+    confirmButtonColor: "#3085d6",
+    cancelButtonColor: "#d33",
+    confirmButtonText: "Yes, delete it!"
+  }).then((result) => {
+    if (result.isConfirmed) {
+      element.closest(".main").remove()
+      Swal.fire({
+        title: "Deleted!",
+        text: "Your file has been deleted.",
+        icon: "success"
+      });
+    }
+  });
+
 }
 
 
